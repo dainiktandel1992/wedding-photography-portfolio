@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Wedding Photography Portfolio — Multi-page React Website
 
 React + Vite multi-page portfolio inspired by the editorial look and photography-focused features of the Solene reference theme. This is an original React implementation, not a copy of the proprietary WordPress theme or its assets.
@@ -30,3 +31,6 @@ Push the project to GitHub and import the repository into Vercel. Framework: Vit
 - Full-screen homepage image slider with automatic rotation, arrows and slide indicators.
 - Service overview cards and individual service detail pages at `/services/:slug`.
 - Click any gallery image to open a full-screen lightbox; use arrow keys or on-screen arrows to browse the gallery.
+=======
+# wedding-photography-portfolio
+>>>>>>> f8abb4332db3ff1610572b47726d9373f33c2e81
