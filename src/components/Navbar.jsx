@@ -1,0 +1,4 @@
+import { useState } from 'react'
+import { Link, NavLink } from 'react-router-dom'
+import { Menu, X } from 'lucide-react'
+export default function Navbar(){const[open,setOpen]=useState(false);const links=[['Home','/'],['About','/about'],['Portfolio','/portfolio'],['Services','/services'],['Journal','/blog'],['Contact','/contact']];return <header className="site-header"><Link className="brand" to="/" onClick={()=>setOpen(false)}><span className="brand-mark">É</span><span><strong>ÉLAN</strong><small>PHOTOGRAPHY STUDIO</small></span></Link><button className="menu-toggle" onClick={()=>setOpen(!open)} aria-label="Toggle navigation">{open?<X/>:<Menu/>}</button><nav className={open?'nav-links is-open':'nav-links'}>{links.map(([label,path])=><NavLink end={path==='/'} key={path} to={path} onClick={()=>setOpen(false)}>{label}</NavLink>)}<Link className="nav-cta" to="/contact" onClick={()=>setOpen(false)}>Let's talk <span>↗</span></Link></nav></header>}
